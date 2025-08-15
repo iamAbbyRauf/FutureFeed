@@ -1,0 +1,13 @@
+{
+  "mode": "light",
+  "primary": { "main": "#4F46E5", "light": "#818CF8", "dark": "#3730A3", "contrastText": "#FFFFFF" },
+  "secondary": { "main": "#0EA5E9", "light": "#7DD3FC", "dark": "#0369A1", "contrastText": "#06243A" },
+  "success": { "main": "#16A34A" },
+  "error": { "main": "#DC2626" },
+  "warning": { "main": "#F59E0B" },
+  "background": { "default": "#FAFAFB", "paper": "#FFFFFF" },
+  "text": { "primary": "#0B1220", "secondary": "#4B5563" },
+  "divider": "rgba(2,6,23,0.08)"
+}
+
+
